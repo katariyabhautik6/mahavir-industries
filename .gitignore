@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build & Vite output
+dist/
+.vite/
+*.local
+
+# Logs & OS files
+logs/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+
+# Android / Gradle generated artifacts
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/capacitor-cordova-android-plugins/
+android/app/src/main/assets/public/
+android/.idea/
+*.iml
